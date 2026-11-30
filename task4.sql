@@ -9,11 +9,12 @@ SELECT COUNT(*) AS TOTAL_RECORDS
 
 SELECT SUM(SAL) AS TOTAL_SALARY,
  AVG(SAL) AS AVERAGE_SALARY FROM 
-EMP;
+EMP;
 
 3.Determine the max and min salary and rename the column as “max_salary” and “min_salary
 
-SELECT MAX(SAL) AS MAX_SALARY, MIN(SAL) AS MIN_SALARY FROM 
+SELECT MAX(SAL) AS MAX_SALARY, 
+MIN(SAL) AS MIN_SALARY FROM 
 EMP;
 
 4.Find number of unique departments from the EMPLOYEES table.
@@ -24,7 +25,10 @@ EMP;
 5.Display job wise sum, average, maximum, and minimum salary from EMPLOYEES table
 
 SELECT JOB, SUM(SAL) AS TOTAL_SALARY, AVG(SAL) AS AVERAGE_SALARY, 
-MAX(SAL) AS MAX_SALARY, MIN(SAL) AS MIN_SALARY FROM EMP GROUP BY JOB;
+MAX(SAL) AS MAX_SALARY, 
+MIN(SAL) AS MIN_SALARY 
+FROM EMP
+ GROUP BY JOB;
 
 6.Display maximum salaries of all the departments having maximum salary >2000
 
@@ -35,8 +39,12 @@ DEPTNO HAVING MAX(SAL) > 2000;
 salary greater than 1000. Sort the result with the sum of salary in descending order.
 
 SELECT JOB, SUM(SAL) AS TOTAL_SALARY, AVG(SAL) AVERAGE_SALARY, 
-MAX(SAL) AS MAX_SALARY, MIN(SAL) AS MIN_SALARY FROM EMP WHERE DEPTNO
-= 10 GROUP BY JOB HAVING AVG(SAL) > 1000 
+MAX(SAL) AS MAX_SALARY,
+ MIN(SAL) AS MIN_SALARY
+ FROM EMP 
+WHERE DEPTNO= 10 
+GROUP BY JOB
+ HAVING AVG(SAL) > 1000 
 ORDER BY SUM(SAL) DESC;
 
 
