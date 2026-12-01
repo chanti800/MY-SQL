@@ -1,0 +1,39 @@
+
+
+
+1.COMMIT Command
+
+BEGIN TRANSACTION;
+
+INSERT INTO Employees (Employee_ID, Last_Name, Salary)
+VALUES (29, 'Shiv', 696969);
+
+COMMIT TRANSACTION;
+
+
+2.ROLLBACK Command
+
+BEGIN TRANSACTION;
+
+UPDATE Employees
+SET Salary = 7000
+WHERE Employee_ID = 29;
+
+ROLLBACK TRANSACTION;
+
+3.SAVEPOINT and ROLLBACK TO SAVEPOINT
+
+
+BEGIN TRANSACTION;
+
+INSERT INTO Employees (Emp_ID, Last_Name, Salary)
+VALUES (34, 'Darshan', 60000);
+
+SAVE TRANSACTION spl;
+
+INSERT INTO Employees (Emp_ID, Last_Name, Salary)
+VALUES (7, 'Yognesh', 8500);
+
+ROLLBACK TRANSACTION spl;
+
+COMMIT TRANSACTION;
