@@ -20,6 +20,7 @@ SELECT E.ENAME, D.DNAME
 FROM EMP E
 INNER JOIN DEPT D
 ON E.DEPTNO = D.DEPTNO;
+WITH READ ONLY;
 
 3. Display all the views generated
 
