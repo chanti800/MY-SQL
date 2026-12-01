@@ -40,18 +40,22 @@ VALUES (111, 'DEEPAK', 'CLERK', 105, 10, 4900, NULL, '1992-05-11');
 3. Update the EMP table to set the value of commission of all employees to 
 Rs1000/- who are working as “clerk”.
 CODE
-UPDATE EMP SET COMMISSION = 1000 WHERE JOB = 'CLERK';
+UPDATE EMP 
+SET COMMISSION = 1000 
+WHERE JOB = 'CLERK';
 
 
 
 4. Delete the records from EMP table whose job is “Admin”. 
 CODE
-DELETE FROM EMP WHERE JOB = 'ADMIN';
+DELETE FROM EMP
+WHERE JOB = 'ADMIN';
 
 
 5. Delete the rows from DEPT table whose deptno is 10.
 CODE
-DELETE FROM DEPT WHERE DEPTNO = 10;
+DELETE FROM DEPT 
+WHERE DEPTNO = 10;
 
 
 
